@@ -1146,3 +1146,45 @@ body * {
         padding: 14px 24px !important;
     }
 }
+
+/* CENTER ALIGN RESEARCH PUBLICATION */
+#publications {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+#publications .section-label,
+#publications h2 {
+    text-align: center !important;
+    width: 100%;
+}
+
+#publications .project-card {
+    width: 90% !important;
+    max-width: 950px !important;
+    margin: 30px auto !important;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#publications .project-content {
+    width: 100%;
+}
+
+#publications .project-tags {
+    justify-content: flex-start;
+}
+
+#publications .project-link {
+    margin: 35px auto 5px !important;
+}
+
+@media (max-width: 600px) {
+    #publications .project-card {
+        width: 95% !important;
+        padding: 20px !important;
+    }
+}
